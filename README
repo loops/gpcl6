@@ -1,0 +1,9 @@
+To make gpcl6 executable that converts PCL print file
+into a PDF.
+
+Archived copy of the source from this git repo:
+
+https://github.com/ArtifexSoftware/ghostpdl.git
+
+
+Can "./configure", and then "make gpcl6"
